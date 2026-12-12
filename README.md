@@ -21,9 +21,11 @@ Aplicación de escritorio **100% nativa en Rust y Win32 API**, **sin WebView2, s
 ## Requisitos y compilación en Windows
 
 1. Instalar **Rust** (`rustup`) con toolchain MSVC para Windows (`x86_64-pc-windows-msvc` o `i686-pc-windows-msvc` para PCs de 32 bits).
-2. Compilar ejecutable portable optimizado por tamaño y velocidad:
+2. Clonar el repositorio y compilar el ejecutable portable optimizado por tamaño y velocidad:
 
 ```bash
+git clone https://github.com/olshhhh/kite-agent.git
+cd kite-agent
 cargo build --release
 ```
 

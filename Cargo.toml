@@ -2,7 +2,8 @@
 name = "kite-agent"
 version = "0.2.0"
 description = "Agente de IA 100% nativo para Windows (Win32 + Rust), sin WebView ni Chromium, ultra ligero y portable"
-authors = ["Kite Agent Contributors"]
+authors = ["olshhhh"]
+repository = "https://github.com/olshhhh/kite-agent"
 edition = "2021"
 
 [dependencies]
