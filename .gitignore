@@ -1,0 +1,6 @@
+/target/
+kite-data/
+*.exe
+*.pdb
+*.tmp
+.DS_Store

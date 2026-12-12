@@ -1,0 +1,6 @@
+{
+  "name": "Kite Agent",
+  "description": "Aplicación nativa y ligera para Windows con Tauri y Rust para conversar con agentes de IA (OpenAI, Claude, Google AI Studio y más) usando tu propia API key e historial persistente portable.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
