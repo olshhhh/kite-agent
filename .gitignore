@@ -1,6 +1,17 @@
-/target/
-kite-data/
+# Binarios compilados
 *.exe
-*.pdb
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Datos locales portables del usuario (chats y API keys)
+kite-data/
 *.tmp
+
+# Archivos del sistema / IDE
 .DS_Store
+Thumbs.db
+.vscode/
+.idea/
